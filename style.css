@@ -1,0 +1,502 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    background-image: url("Images/Hero-Image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+nav img{
+    width: 10rem;
+}
+nav ul{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+nav ul li a:hover,.active{
+    color: cornflowerblue;
+}
+.hero{
+    width: 50%;
+    padding: 8rem 0 0 2rem;
+}
+.hero-content{
+    font-size: 1.2rem;
+    color: rgba(0, 0, 0, 0.667);
+    margin-bottom: 1.5rem;
+}
+.hero-title{
+    font-size: 4.5rem;
+    font-weight: bold;
+    color: black;
+}
+.hero-btn{
+    padding: 1.5rem 2.5rem;
+    margin-bottom: 1.5rem;
+    background-color: #0328aa;
+    color: white;
+    border: none;
+    border-radius: 0.7rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.hero-btn:hover{
+    opacity: 0.8;
+}
+.Companies-we-work-with{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 2rem;
+}
+.Company-header{
+    font-size: 1.2rem;
+}
+.Company-title{
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: black;
+    margin: 1rem 0;
+}
+.Companies-imgs{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+.Company-img{
+    width: 100%;
+    max-width: 7rem;
+    height: 100%;
+    object-fit: contain;
+}
+.About-Us{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5rem;
+    margin-top: 5rem;
+    padding: 1rem 2rem;
+}
+.About-img{
+    width: calc((100% - 5rem)/2);
+    max-width: 37rem;
+}
+.About-text{
+    font-size: 1.1rem;
+    color: rgba(0, 0, 0, 0.667);
+}
+.About-text h2{
+    font-size: 2rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 1rem;
+}
+.Our-services{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+}
+.Our-services-header{
+    width: 50%;
+}
+.Our-services-title{
+    font-size: 2.3rem;
+    font-weight: bold;
+    color: black;
+}
+.Our-services-subtitle{
+    font-size: 0.85rem;
+    color: rgba(0, 0, 0, 0.767);
+}
+.Services-list{
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+}
+.Service-item{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.Servcice-img{
+    width: 100%;
+    max-width: 23rem;
+    height: 15rem;
+    object-fit: cover;
+}
+.Our-services-title{
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.885);
+}
+.Our-services-subtitle{
+    font-size: 1rem;
+    color: rgba(0, 0, 0, 0.667);
+    line-height: 1.4rem;
+}
+.Why-Choose-Us{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 2rem;
+    margin-top: 8rem;
+    background-color: rgb(3, 40, 170);
+    background-image: url("Images/why-choose-us/Why-choose-us-bg.png");
+    padding: 11rem 2rem;
+    color: white;
+}
+.Why-Choose-Us-list{
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+}
+.Why-Choose-Us-item{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.1);
+    gap: 1rem;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    width: 23rem;
+}
+.Why-Choose-Us-icon{
+    width: 4rem;
+    height: 4rem;
+    margin-top: 1rem;
+    object-fit: contain;
+}
+.wcu-title{
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+.wcu-subtitle{
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.4rem;
+}
+.wcu-number{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.Why-Choose-Us-title{
+    font-size: 2.3rem;
+    font-weight: bold;
+}
+.Why-Choose-Us-subtitle{
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.4rem;
+}
+.Why-Choose-Us-header{
+    gap: 1rem;
+    width: 50%;
+}
+.wcu-text{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.Testimonials{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding: 1rem 2rem;
+}
+.Testimonials-header{
+    width: 50%;
+}
+.Testimonials-title{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.Testimonials-subtitle{
+    font-size: 0.9rem;
+    color: rgba(0, 0, 0, 0.667);
+}
+.Testimonials-list{
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+}
+.Testimonials-item{
+    display: flex;
+    flex-direction: column;
+    background-color: #eef5ff;
+    gap: 1rem;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    width: 23rem;
+}
+.Testimonials-img{
+    width: 4rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.img-test-title{
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.885);
+}
+.img-test-subtitle{
+    font-size: 0.9rem;
+    color: rgba(0, 0, 0, 0.667);
+}
+.Our-Team{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding: 1rem 2rem;
+}
+.Our-Team-header{
+    width: 50%;
+}
+.Our-Team-title{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.Our-Team-subtitle{
+    font-size: 0.9rem;
+    color: rgba(0, 0, 0, 0.667);
+}
+.Our-Team-list{
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+}
+.Our-Team-item{
+    width: calc((100% - 6rem)/4);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 1rem;
+}
+.Our-Team-img{
+    width: 100%;
+    border-radius: 1rem;
+    object-fit: cover;
+}
+.ot-img-header{
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.885);
+}
+.ot-img-title{
+    font-size: 0.7rem;
+    color: rgba(0, 0, 0, 0.667);
+}
+.Our-Team-socials{
+    display: flex;
+    gap: 0.5rem;
+}
+.Our-Team-socials-img{
+    width: calc((100% - 1.5rem)/4);
+    height: 2.5rem;
+    object-fit: contain;
+    cursor: pointer;
+}
+.Contact{
+    display: flex;
+    justify-content: space-between;
+    background-image: url("Images/cta-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    gap: 5rem;
+    margin-top: 3rem;
+}
+.Contact-header{
+    width: 40%;
+    padding: 5rem 2rem;
+}
+.Contact-title{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+.Contact-subtitle{
+    font-size: 0.9rem;
+    color: white;
+    line-height: 1.4rem;
+}
+.Contact-form{
+    width: 60%;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 1rem;
+    padding: 2rem 2rem;
+    margin: 3rem 2rem 0 0;
+}
+.Contact-form-title{
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 1rem;
+}
+.Contact-form-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* align-items: center; */
+    gap: 1rem;
+}
+.Contact-form-inputs{
+    display: flex;
+    gap: 1rem;
+}
+.Contact-form-name-email{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.inp-name-email{
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 0.4px solid white;
+    border-radius: 0.5rem;
+}
+.inp-name-email::placeholder{
+    color: rgba(255, 255, 255, 0.8);
+}
+.Contact-form-message{
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 0.4px solid white;
+    border-radius: 0.5rem;
+}
+.Contact-form-message::placeholder{
+    color: rgba(255, 255, 255, 0.8);
+}
+.Contact-form-btn{
+    padding: 0.8rem 1rem;
+    width: 100%;
+    color: #0328AA;
+    font-size: 1.2rem;
+    background-color: white;
+    border: 0.4px solid white;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+footer{
+    background-color: #2F3031;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5rem;
+    padding: 2rem;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-about{
+    width: calc((80% - 5rem)/2);
+    font-size: 0.9rem;
+}
+.footer-logo{
+    width: 100%;
+    max-width: 13rem;
+    object-fit: contain;
+}
+.footer-links {
+    width: calc((80% - 5rem)/2);
+    display: flex;
+    gap: 2rem;
+}
+.footer-links-item{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1.1rem;
+    width: calc((100% - 4rem)/3);
+}
+.footer-links-item h3{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+.footer-links-item a{
+    text-decoration: none;
+    color: white;
+}
+.footer-bottom{
+    text-align: center;
+    font-size: 1.2rem;
+}
+.contact-img{
+    width: 1.2rem;
+    height: 1.2rem;
+    object-fit: contain;
+    margin-right: 0.5rem;
+}
+
+@media screen and (max-width: 768px) {
+    html{
+        font-size: 12px;
+    }
+    nav ul,nav{
+        flex-wrap: wrap;
+    }
+    .About-Us{
+        flex-direction: column;
+    }
+    .Companies-imgs{
+        flex-wrap: wrap;
+    }
+    .Our-services{
+        flex-direction: column;
+    }
+    .Services-list{
+        flex-direction: column;
+    }
+    .Why-Choose-Us-list{
+        flex-direction: column;
+    }
+    .Testimonials-list{
+        flex-direction: column;
+    }
+    .Our-Team-list{
+        flex-direction: column;
+    }
+    .Our-Team-item{
+        min-width: 25rem;
+    }
+    .Contact{
+        flex-direction: column;
+    }
+    .Contact-form-inputs{
+        flex-direction: column;
+    }
+    .footer-top{
+        flex-direction: column;
+    }
+}
