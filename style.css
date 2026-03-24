@@ -499,4 +499,7 @@ footer{
     .footer-top{
         flex-direction: column;
     }
+    .footer-links{
+        flex-direction: column;
+    }
 }
